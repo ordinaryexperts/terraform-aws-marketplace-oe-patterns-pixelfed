@@ -11,7 +11,7 @@ terraform {
 resource "aws_cloudformation_stack" "oe_patterns_pixelfed" {
   name = var.stack_name
 
-  template_url = "https://awsmp-cft-211125678794-1707910187780.s3.us-east-1.amazonaws.com/b0d1c344-27ad-4a88-b495-28e833322424/b0d1c344-27ad-4a88-b495-28e833322424/template.yaml"
+  template_url = "https://awsmp-cft-360312772214-1782838185296.s3.us-east-1.amazonaws.com/2c3f6f63-778f-4e15-91ac-7b80c94a124c/template.yaml"
 
   capabilities = ["CAPABILITY_NAMED_IAM"]
 
