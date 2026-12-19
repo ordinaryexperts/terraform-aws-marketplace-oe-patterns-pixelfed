@@ -1,5 +1,9 @@
 # Unreleased
 
+# 2.2.1
+
+* Update to Pixelfed on AWS by FOSSonCloud pattern 2.2.1.
+
 # 2.1.0
 
 * Upgrading to OE Pixelfed Pattern 2.1.0 (Pixelfed v0.12.7)
